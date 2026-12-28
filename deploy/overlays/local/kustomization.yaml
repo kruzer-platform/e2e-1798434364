@@ -7,4 +7,4 @@ resources:
   - ../../base
 images:
   - name: ghcr.io/kruzer-platform/e2e-1798434364
-    newTag: initial
+    newTag: f047d23fe73fbb54283740e9d2a0a0ee635fd881
