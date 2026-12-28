@@ -1,0 +1,5 @@
+# gitleaks: the default rules. Add project-specific rules here if needed.
+title = "e2e-1798434364"
+
+[extend]
+useDefault = true
